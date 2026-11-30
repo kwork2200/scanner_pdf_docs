@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/ads/app_open_ad_manager.dart';
-import 'package:scanner_pdf_docs/routes/app_pages.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/screens/splash/splash_binding.dart';
-import 'package:scanner_pdf_docs/services/app_lifecycle_service.dart';
-import 'package:scanner_pdf_docs/services/remote_config_service.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/ads/app_open_ad_manager.dart';
+import 'package:document_viewer_all_in_one/routes/app_pages.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/screens/splash/splash_binding.dart';
+import 'package:document_viewer_all_in_one/services/app_lifecycle_service.dart';
+import 'package:document_viewer_all_in_one/services/remote_config_service.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'firebase_options.dart';
@@ -45,7 +45,7 @@ class MyApp extends StatelessWidget {
       splitScreenMode: true,
       builder: (context, child) {
         return GetMaterialApp(
-          title: 'PDF Viewer',
+          title: 'Document Viewer',
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(seedColor: AppColors.infoBlue),
             useMaterial3: true,

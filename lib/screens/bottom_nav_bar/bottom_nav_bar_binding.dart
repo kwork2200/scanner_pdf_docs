@@ -1,9 +1,9 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/bottom_nav_bar/bottom_nav_bar_controller.dart';
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
-import 'package:scanner_pdf_docs/screens/gallery/gallery_controller.dart';
-import 'package:scanner_pdf_docs/screens/tools/tools_controller.dart';
-import 'package:scanner_pdf_docs/screens/account/account_controller.dart';
+import 'package:document_viewer_all_in_one/screens/bottom_nav_bar/bottom_nav_bar_controller.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/screens/gallery/gallery_controller.dart';
+import 'package:document_viewer_all_in_one/screens/tools/tools_controller.dart';
+import 'package:document_viewer_all_in_one/screens/account/account_controller.dart';
 
 class BottomNavBarBinding extends Bindings {
   @override

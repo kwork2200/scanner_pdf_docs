@@ -71,24 +71,29 @@ class AppOpenAdManager {
       loadAd();
       return;
     }
+    
     if (appopenredy) {
       print('⚠️ App Open Ad already showing, skipping duplicate request');
+      onAdDismissedCallback?.call();
       return;
     }
+    
     if (_appOpenLoadTime != null &&
         DateTime.now().subtract(maxCacheDuration).isAfter(_appOpenLoadTime!)) {
       print('⚠️ App Open Ad expired, disposing and reloading');
-      _appOpenAd!.dispose();
+      _appOpenAd?.dispose();
       _appOpenAd = null;
+      appopenredy = false;
       onAdDismissedCallback?.call();
       loadAd();
       return;
     }
 
     print('📺 Attempting to show App Open Ad...');
+    appopenredy = true; // Set flag before showing to prevent duplicate calls
+    
     _appOpenAd!.fullScreenContentCallback = FullScreenContentCallback(
       onAdShowedFullScreenContent: (ad) {
-        appopenredy = true;
         print('📺 AppOpenAd showing');
       },
       onAdFailedToShowFullScreenContent: (ad, error) {
@@ -100,7 +105,7 @@ class AppOpenAdManager {
         loadAd();
       },
       onAdDismissedFullScreenContent: (ad) {
-        print('✅ AppOpenAd dismissed');
+        print('🔹 App Open Ad dismissed, app is ready');
         appopenredy = false;
         ad.dispose();
         _appOpenAd = null;
@@ -108,7 +113,17 @@ class AppOpenAdManager {
         loadAd();
       },
     );
-    _appOpenAd!.show();
+    
+    try {
+      _appOpenAd!.show();
+    } catch (e) {
+      print('❌ Exception while showing App Open Ad: $e');
+      appopenredy = false;
+      _appOpenAd?.dispose();
+      _appOpenAd = null;
+      onAdDismissedCallback?.call();
+      loadAd();
+    }
   }
 
   void dispose() {

@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/account/account_controller.dart';
-import 'package:scanner_pdf_docs/screens/account/widgets/premium_card_widget.dart';
-import 'package:scanner_pdf_docs/screens/account/widgets/settings_item_widget.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/spacing_widget.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_app_bar.dart';
-import 'package:scanner_pdf_docs/widgets/common/ad_on_back_wrapper.dart';
-import 'package:scanner_pdf_docs/widgets/components/ads/hybrid_native_ad_widget.dart';
+import 'package:document_viewer_all_in_one/screens/account/account_controller.dart';
+import 'package:document_viewer_all_in_one/screens/account/widgets/premium_card_widget.dart';
+import 'package:document_viewer_all_in_one/screens/account/widgets/settings_item_widget.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/spacing_widget.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_app_bar.dart';
+import 'package:document_viewer_all_in_one/widgets/common/ad_on_back_wrapper.dart';
+import 'package:document_viewer_all_in_one/widgets/components/ads/hybrid_native_ad_widget.dart';
 
 class AccountScreen extends GetView<AccountController> {
   const AccountScreen({super.key});

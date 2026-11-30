@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/signature/signature_controller.dart';
-import 'package:scanner_pdf_docs/screens/signature/signature_screen.dart';
+import 'package:document_viewer_all_in_one/screens/signature/signature_controller.dart';
+import 'package:document_viewer_all_in_one/screens/signature/signature_screen.dart';
 
 class SignatureBinding extends Bindings {
   @override

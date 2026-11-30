@@ -1,8 +1,8 @@
 class AppTexts {
   // App Basics
-  static String get appTitle => 'PDF Viewer';
-  static String get splashTitle => 'PDF Viewer';
-  static String get scannerApp => 'PDF Viewer';
+  static String get appTitle => 'Document Viewer';
+  static String get splashTitle => 'Document Viewer';
+  static String get scannerApp => 'Document Viewer';
   static String get splashSubtitle => 'Scan, Save & Share Documents';
 
   // Common
@@ -107,7 +107,7 @@ class AppTexts {
   static String get logoutMessage => 'Are you sure you want to logout?';
   
   // Account Screen
-  static String get pdfScannerApp => 'PDF Scanner App';
+  static String get pdfScannerApp => 'Document Viewer App';
   static String get pro => 'PRO';
   static String get unlimitedScanExport => 'Unlimited Scan & Export';
   static String get textRecognition => 'Text Recognition (OCR)';

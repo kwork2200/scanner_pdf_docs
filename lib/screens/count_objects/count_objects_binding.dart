@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/count_objects/count_objects_controller.dart';
+import 'package:document_viewer_all_in_one/screens/count_objects/count_objects_controller.dart';
 
 class CountObjectsBinding extends Bindings {
   @override

@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/splash/splash_controller.dart';
-import 'package:scanner_pdf_docs/services/app_lifecycle_service.dart';
+import 'package:document_viewer_all_in_one/screens/splash/splash_controller.dart';
+import 'package:document_viewer_all_in_one/services/app_lifecycle_service.dart';
 
 class SplashBinding extends Bindings {
   @override

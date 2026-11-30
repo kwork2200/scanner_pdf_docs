@@ -2,17 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:scanner_pdf_docs/screens/app_pin/app_pin/app_pin_controller.dart';
+import 'package:document_viewer_all_in_one/screens/app_pin/app_pin/app_pin_controller.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:scanner_pdf_docs/screens/account/models/account_settings_model.dart';
-import 'package:scanner_pdf_docs/screens/account/models/premium_feature_model.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/utils/functions.dart';
-import 'package:scanner_pdf_docs/widgets/components/ads/interstitial_ad_manager.dart';
+import 'package:document_viewer_all_in_one/screens/account/models/account_settings_model.dart';
+import 'package:document_viewer_all_in_one/screens/account/models/premium_feature_model.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/utils/functions.dart';
+import 'package:document_viewer_all_in_one/widgets/components/ads/interstitial_ad_manager.dart';
 
 class AccountController extends GetxController {
   final String userId = 'd71e5b7252153f07d64ec137f1fae316';

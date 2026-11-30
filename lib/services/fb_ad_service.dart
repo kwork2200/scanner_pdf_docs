@@ -12,7 +12,7 @@ class FbAdService {
   }
 
   bool _isInitialized = false;
-  static const platform = MethodChannel('com.pdfviewer.pdfviewernew/facebook_ads');
+  static const platform = MethodChannel('com.document_viewer_all_in_one/facebook_ads');
   
   Completer<void>? _interstitialDismissCompleter;
 

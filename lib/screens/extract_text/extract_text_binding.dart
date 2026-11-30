@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/extract_text/extract_text_controller.dart';
-import 'package:scanner_pdf_docs/screens/extract_text/extract_text_screen.dart';
+import 'package:document_viewer_all_in_one/screens/extract_text/extract_text_controller.dart';
+import 'package:document_viewer_all_in_one/screens/extract_text/extract_text_screen.dart';
 
 class ExtractTextBinding extends Bindings {
   @override

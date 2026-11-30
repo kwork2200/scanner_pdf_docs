@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
 
 class CommonText extends StatelessWidget {
   final String text;

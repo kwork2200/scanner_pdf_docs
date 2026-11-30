@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/gallery/gallery_controller.dart';
+import 'package:document_viewer_all_in_one/screens/gallery/gallery_controller.dart';
 
 class GalleryBinding extends Bindings {
   @override

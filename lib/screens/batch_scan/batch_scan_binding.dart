@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/batch_scan/batch_scan_controller.dart';
-import 'package:scanner_pdf_docs/screens/batch_scan/batch_scan_screen.dart';
+import 'package:document_viewer_all_in_one/screens/batch_scan/batch_scan_controller.dart';
+import 'package:document_viewer_all_in_one/screens/batch_scan/batch_scan_screen.dart';
 
 class BatchScanBinding extends Bindings {
   @override

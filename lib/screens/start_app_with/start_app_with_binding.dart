@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/start_app_with/start_app_with_controller.dart';
+import 'package:document_viewer_all_in_one/screens/start_app_with/start_app_with_controller.dart';
 
 class StartAppWithBinding extends Bindings {
   @override

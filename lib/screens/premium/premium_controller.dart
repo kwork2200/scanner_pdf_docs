@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
 
 class PremiumController extends GetxController {
   final selectedPlan = 'yearly'.obs;

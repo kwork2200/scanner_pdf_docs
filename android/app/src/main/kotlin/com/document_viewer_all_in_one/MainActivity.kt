@@ -1,4 +1,4 @@
-package com.pdfviewer.pdfviewernew
+package com.document_viewer_all_in_one
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -32,7 +32,7 @@ import com.facebook.ads.AdSize as FbAdSize
 import io.flutter.plugins.googlemobileads.GoogleMobileAdsPlugin
 
 class MainActivity : FlutterActivity() {
-    private val CHANNEL = "com.pdfviewer.pdfviewernew/facebook_ads"
+    private val CHANNEL = "com.document_viewer_all_in_one/facebook_ads"
     private var fbInterstitialAd: InterstitialAd? = null
     private var fbBannerAd: AdView? = null
     private var fbNativeAd: FbNativeAd? = null

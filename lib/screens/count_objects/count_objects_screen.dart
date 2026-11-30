@@ -3,14 +3,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 import 'package:google_mlkit_object_detection/google_mlkit_object_detection.dart';
-import 'package:scanner_pdf_docs/screens/count_objects/count_objects_controller.dart';
-import 'package:scanner_pdf_docs/screens/count_objects/widget/object_overlay_painter.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
-import 'package:scanner_pdf_docs/widgets/common/ad_on_back_wrapper.dart';
+import 'package:document_viewer_all_in_one/screens/count_objects/count_objects_controller.dart';
+import 'package:document_viewer_all_in_one/screens/count_objects/widget/object_overlay_painter.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/widgets/common/ad_on_back_wrapper.dart';
 
 class CountObjectsScreen extends GetView<CountObjectsController> {
   const CountObjectsScreen({super.key});

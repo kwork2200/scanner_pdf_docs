@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
 
 class AppPinController extends GetxController {
   final isPinEnabled = false.obs;

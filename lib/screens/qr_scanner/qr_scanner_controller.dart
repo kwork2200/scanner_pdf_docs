@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/app_utils.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/app_utils.dart';
 
 class QrScannerController extends GetxController {
   final MobileScannerController cameraController = MobileScannerController(

@@ -3,8 +3,8 @@ import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:gal/gal.dart';
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
 
 class SignatureController extends GetxController {
   final ImagePicker _picker = ImagePicker();

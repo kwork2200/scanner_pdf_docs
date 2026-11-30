@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/screens/tools/models/tool_model.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/screens/tools/models/tool_model.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
 
 class ToolsController extends GetxController {
   final selectedTabIndex = 0.obs;

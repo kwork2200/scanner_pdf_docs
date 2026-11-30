@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/bottom_nav_bar/bottom_nav_bar_controller.dart';
-import 'package:scanner_pdf_docs/screens/files/files_screen.dart';
-import 'package:scanner_pdf_docs/screens/home/home_screen.dart';
-import 'package:scanner_pdf_docs/screens/tools/tools_screen.dart';
-import 'package:scanner_pdf_docs/screens/account/account_screen.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/widgets/sheets/scan_bottom_sheet.dart';
-import 'package:scanner_pdf_docs/widgets/components/ads/hybrid_banner_ad_widget.dart';
+import 'package:document_viewer_all_in_one/screens/bottom_nav_bar/bottom_nav_bar_controller.dart';
+import 'package:document_viewer_all_in_one/screens/files/files_screen.dart';
+import 'package:document_viewer_all_in_one/screens/home/home_screen.dart';
+import 'package:document_viewer_all_in_one/screens/tools/tools_screen.dart';
+import 'package:document_viewer_all_in_one/screens/account/account_screen.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/widgets/sheets/scan_bottom_sheet.dart';
+import 'package:document_viewer_all_in_one/widgets/components/ads/hybrid_banner_ad_widget.dart';
 
 class BottomNavBrScreen extends GetView<BottomNavBarController> {
    BottomNavBrScreen({super.key});

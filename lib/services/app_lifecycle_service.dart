@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/ads/app_open_ad_manager.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/screens/app_pin/app_pin/app_pin_controller.dart';
+import '../ads/app_open_ad_manager.dart';
+import '../routes/app_routes.dart';
+import '../screens/app_pin/app_pin/app_pin_controller.dart';
 
 class AppLifecycleService extends GetxController with WidgetsBindingObserver {
   static AppLifecycleService get to => Get.find();

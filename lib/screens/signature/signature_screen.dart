@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/home/widget/recent_document_item.dart';
-import 'package:scanner_pdf_docs/screens/signature/signature_controller.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/spacing_widget.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text_field.dart';
-import 'package:scanner_pdf_docs/widgets/common/ad_on_back_wrapper.dart';
-import 'package:scanner_pdf_docs/widgets/components/ads/hybrid_native_ad_widget.dart';
-import 'package:scanner_pdf_docs/utils/functions.dart';
+import 'package:document_viewer_all_in_one/screens/home/widget/recent_document_item.dart';
+import 'package:document_viewer_all_in_one/screens/signature/signature_controller.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/spacing_widget.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text_field.dart';
+import 'package:document_viewer_all_in_one/widgets/common/ad_on_back_wrapper.dart';
+import 'package:document_viewer_all_in_one/widgets/components/ads/hybrid_native_ad_widget.dart';
+import 'package:document_viewer_all_in_one/utils/functions.dart';
 
 class SignatureScreen extends GetView<SignatureController> {
   const SignatureScreen({super.key});

@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/spacing_widget.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_app_bar.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/spacing_widget.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_app_bar.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
 
 class TermsConditionsScreen extends StatelessWidget {
   const TermsConditionsScreen({super.key});
@@ -37,11 +37,11 @@ class TermsConditionsScreen extends StatelessWidget {
           children: [
             _buildSection(
               title: 'Acceptance of Terms',
-              content: 'By downloading, installing, or using PDF Scanner application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the application.',
+              content: 'By downloading, installing, or using Document Viewer application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the application.',
             ),
             _buildSection(
               title: 'License Grant',
-              content: 'We grant you a limited, non-exclusive, non-transferable, revocable license to use the PDF Scanner application for your personal or business use, subject to these terms and conditions.',
+              content: 'We grant you a limited, non-exclusive, non-transferable, revocable license to use the Document Viewer application for your personal or business use, subject to these terms and conditions.',
             ),
             _buildSection(
               title: 'User Responsibilities',
@@ -53,7 +53,7 @@ class TermsConditionsScreen extends StatelessWidget {
             ),
             _buildSection(
               title: 'Intellectual Property',
-              content: 'All content, features, and functionality of the app, including but not limited to text, graphics, logos, icons, images, and software, are the exclusive property of PDF Scanner and are protected by copyright, trademark, and other intellectual property laws.',
+              content: 'All content, features, and functionality of the app, including but not limited to text, graphics, logos, icons, images, and software, are the exclusive property of Document Viewer and are protected by copyright, trademark, and other intellectual property laws.',
             ),
             _buildSection(
               title: 'User Content',
@@ -88,14 +88,14 @@ class TermsConditionsScreen extends StatelessWidget {
               content: 'For any questions about these Terms and Conditions, please contact us at:\n\nEmail: vaghasiyasanket36@gmail.com\nPhone: +91 97260 30303',
             ),
             Spacing.height(AppDimensions.spacingMedium),
-            Center(
-              child: CommonText(
-                text: 'Last Updated: ${DateTime.now().year}',
-                fontSize: AppFontSizes.fontSmall,
-                fontWeight: AppFontWeights.normal,
-                color: AppColors.grey,
-              ),
-            ),
+            // Center(
+            //   child: CommonText(
+            //     text: 'Last Updated: ${DateTime.now().year}',
+            //     fontSize: AppFontSizes.fontSmall,
+            //     fontWeight: AppFontWeights.normal,
+            //     color: AppColors.grey,
+            //   ),
+            // ),
             Spacing.height(AppDimensions.spacingMedium),
           ],
         ),
@@ -124,6 +124,7 @@ class TermsConditionsScreen extends StatelessWidget {
           fontWeight: AppFontWeights.normal,
           color: AppColors.grey,
           textAlign: TextAlign.justify,
+          softWrap: true,
         ),
         Spacing.height(AppDimensions.spacingMedium),
         Divider(

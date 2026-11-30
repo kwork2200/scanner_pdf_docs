@@ -2,13 +2,13 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:pro_image_editor/pro_image_editor.dart';
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
 
 class ProImageEditorScreen extends StatelessWidget {
   final File imageFile;
@@ -90,9 +90,7 @@ class ProImageEditorScreen extends StatelessWidget {
             }
           },
         ),
-        configs: ProImageEditorConfigs(
-          theme: ThemeData.dark(),
-        ),
+        configs: const ProImageEditorConfigs(),
       ),
     );
   }

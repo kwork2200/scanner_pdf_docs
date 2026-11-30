@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
 
 class ExtractTextController extends GetxController {
   final ImagePicker _picker = ImagePicker();

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:camera/camera.dart';
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/spacing_widget.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/spacing_widget.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
 
 class ScanScreen extends GetView<ScanController> {
   ScanScreen({super.key});

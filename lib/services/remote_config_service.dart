@@ -18,30 +18,40 @@ class RemoteConfigService {
   Stream<void> get configUpdates => _configUpdateController.stream;
 
   static const Map<String, dynamic> _defaults = {
-    'show_banner_ads': true,
-    'show_native_ads': true,
-    'show_open_ads': true,
+    // Banner Ad IDs
+    'scanner_docs_android_banner_ad_id': 'ca-app-pub-3940256099942544/6300978111',
+    'scanner_docs_android_fb_banner_ad_id': 'IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID',
     
-    'use_facebook_ads': false,
-    'show_fb_banner_ads': true,
-    'show_fb_native_ads': true,
+    // Interstitial Ad IDs
+    'scanner_docs_android_interstitial_ad_id': 'ca-app-pub-3940256099942544/1033173712',
+    'scanner_docs_android_fb_interstitial_ad_id': 'VID_HD_16_9_46S_APP_INSTALL#YOUR_PLACEMENT_ID',
     
-    'show_third_party_banner_ads': true,
-    'show_third_party_native_ads': true,
-    'third_party_ad_url': 'http://1261.mark.qureka.com/',
+    // Native Ad IDs
+    'scanner_docs_android_native_ad_id': 'ca-app-pub-3940256099942544/2247696110',
+    'scanner_docs_android_fb_native_ad_id': 'IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID',
     
-    'show_third_party_interstitial_ads': true,
+    // Open Ad IDs
+    'scanner_docs_android_open_ad_id': 'ca-app-pub-3940256099942544/9257395921',
     
-    'show_interstitial_ads': true,
-    'show_fb_interstitial_ads': true,
-    'interstitial_ad_frequency': 1,
-    'android_banner_ad_id': 'ca-app-pub-3940256099942544/6300978111',
-    'android_interstitial_ad_id': 'ca-app-pub-3940256099942544/1033173712',
-    'android_native_ad_id': 'ca-app-pub-3940256099942544/2247696110',
-    'android_open_ad_id': 'ca-app-pub-3940256099942544/9257395921',
-    'android_fb_banner_ad_id': 'IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID',
-    'android_fb_interstitial_ad_id': 'VID_HD_16_9_46S_APP_INSTALL#YOUR_PLACEMENT_ID',
-    'android_fb_native_ad_id': 'IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID',
+    // Ad Display Toggles
+    'scanner_docs_show_banner_ads': true,
+    'scanner_docs_show_fb_banner_ads': true,
+    'scanner_docs_show_interstitial_ads': true,
+    'scanner_docs_show_fb_interstitial_ads': true,
+    'scanner_docs_show_native_ads': true,
+    'scanner_docs_show_fb_native_ads': true,
+    'scanner_docs_show_open_ads': true,
+    'scanner_docs_show_third_party_banner_ads': true,
+    'scanner_docs_show_third_party_interstitial_ads': true,
+    'scanner_docs_show_third_party_native_ads': true,
+    'scanner_docs_interstitial_ad_frequency': 1,
+    
+    // Third Party Ad URL
+    'scanner_docs_third_party_ad_url': '',
+    'scanner_docs_third_party_interstitial_ad_url_1': '',
+    
+    // Facebook Ads Toggle
+    'scanner_docs_use_facebook_ads': true,
   };
 
   /// Initialize Remote Config
@@ -123,106 +133,106 @@ class RemoteConfigService {
   /// Check if Facebook Ads should be used as primary/fallback
   bool get useFacebookAds {
     try {
-      return _remoteConfig.getBool('use_facebook_ads');
+      return _remoteConfig.getBool('scanner_docs_use_facebook_ads');
     } catch (e) {
-      print('⚠️ Error getting use_facebook_ads: $e');
-      return _defaults['use_facebook_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_use_facebook_ads: $e');
+      return _defaults['scanner_docs_use_facebook_ads'] as bool;
     }
   }
 
   /// Check if third-party banner ads should be shown (fallback image ads)
   bool get showThirdPartyBannerAds {
     try {
-      return _remoteConfig.getBool('show_third_party_banner_ads');
+      return _remoteConfig.getBool('scanner_docs_show_third_party_banner_ads');
     } catch (e) {
-      print('⚠️ Error getting show_third_party_banner_ads: $e');
-      return _defaults['show_third_party_banner_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_third_party_banner_ads: $e');
+      return _defaults['scanner_docs_show_third_party_banner_ads'] as bool;
     }
   }
 
   /// Check if third-party native ads should be shown (fallback image ads)
   bool get showThirdPartyNativeAds {
     try {
-      return _remoteConfig.getBool('show_third_party_native_ads');
+      return _remoteConfig.getBool('scanner_docs_show_third_party_native_ads');
     } catch (e) {
-      print('⚠️ Error getting show_third_party_native_ads: $e');
-      return _defaults['show_third_party_native_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_third_party_native_ads: $e');
+      return _defaults['scanner_docs_show_third_party_native_ads'] as bool;
     }
   }
 
   /// Get third-party ad click URL
   String get thirdPartyAdUrl {
     try {
-      return _remoteConfig.getString('third_party_ad_url');
+      return _remoteConfig.getString('scanner_docs_third_party_ad_url');
     } catch (e) {
-      print('⚠️ Error getting third_party_ad_url: $e');
-      return _defaults['third_party_ad_url'] as String;
+      print('⚠️ Error getting scanner_docs_third_party_ad_url: $e');
+      return _defaults['scanner_docs_third_party_ad_url'] as String;
     }
   }
 
   /// Check if third-party interstitial ads should be shown
   bool get showThirdPartyInterstitialAds {
     try {
-      return _remoteConfig.getBool('show_third_party_interstitial_ads');
+      return _remoteConfig.getBool('scanner_docs_show_third_party_interstitial_ads');
     } catch (e) {
-      print('⚠️ Error getting show_third_party_interstitial_ads: $e');
-      return _defaults['show_third_party_interstitial_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_third_party_interstitial_ads: $e');
+      return _defaults['scanner_docs_show_third_party_interstitial_ads'] as bool;
     }
   }
 
   /// Get third-party interstitial ad URL 1 (Qureka)
   String get thirdPartyInterstitialAdUrl1 {
     try {
-      return _remoteConfig.getString('third_party_interstitial_ad_url_1');
+      return _remoteConfig.getString('scanner_docs_third_party_interstitial_ad_url_1');
     } catch (e) {
-      print('⚠️ Error getting third_party_interstitial_ad_url_1: $e');
-      return _defaults['third_party_interstitial_ad_url_1'] as String;
+      print('⚠️ Error getting scanner_docs_third_party_interstitial_ad_url_1: $e');
+      return _defaults['scanner_docs_third_party_interstitial_ad_url_1'] as String? ?? '';
     }
   }
 
   /// Check if banner ads should be shown
   bool get showBannerAds {
     try {
-      return _remoteConfig.getBool('show_banner_ads');
+      return _remoteConfig.getBool('scanner_docs_show_banner_ads');
     } catch (e) {
-      print('⚠️ Error getting show_banner_ads: $e');
-      return _defaults['show_banner_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_banner_ads: $e');
+      return _defaults['scanner_docs_show_banner_ads'] as bool;
     }
   }
 
   bool get showFbBannerAds {
     try {
-      return _remoteConfig.getBool('show_fb_banner_ads');
+      return _remoteConfig.getBool('scanner_docs_show_fb_banner_ads');
     } catch (e) {
-      print('⚠️ Error getting show_fb_banner_ads: $e');
-      return _defaults['show_fb_banner_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_fb_banner_ads: $e');
+      return _defaults['scanner_docs_show_fb_banner_ads'] as bool;
     }
   }
 
   bool get showNativeAds {
     try {
-      return _remoteConfig.getBool('show_native_ads');
+      return _remoteConfig.getBool('scanner_docs_show_native_ads');
     } catch (e) {
-      print('⚠️ Error getting show_native_ads: $e');
-      return _defaults['show_native_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_native_ads: $e');
+      return _defaults['scanner_docs_show_native_ads'] as bool;
     }
   }
 
   bool get showOpenAds {
     try {
-      return _remoteConfig.getBool('show_open_ads');
+      return _remoteConfig.getBool('scanner_docs_show_open_ads');
     } catch (e) {
-      print('⚠️ Error getting show_open_ads: $e');
-      return _defaults['show_open_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_open_ads: $e');
+      return _defaults['scanner_docs_show_open_ads'] as bool;
     }
   }
 
   bool get showFbNativeAds {
     try {
-      return _remoteConfig.getBool('show_fb_native_ads');
+      return _remoteConfig.getBool('scanner_docs_show_fb_native_ads');
     } catch (e) {
-      print('⚠️ Error getting show_fb_native_ads: $e');
-      return _defaults['show_fb_native_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_fb_native_ads: $e');
+      return _defaults['scanner_docs_show_fb_native_ads'] as bool;
     }
   }
 
@@ -234,19 +244,19 @@ class RemoteConfigService {
   /// Check if interstitial ads should be shown
   bool get showInterstitialAds {
     try {
-      return _remoteConfig.getBool('show_interstitial_ads');
+      return _remoteConfig.getBool('scanner_docs_show_interstitial_ads');
     } catch (e) {
-      print('⚠️ Error getting show_interstitial_ads: $e');
-      return _defaults['show_interstitial_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_interstitial_ads: $e');
+      return _defaults['scanner_docs_show_interstitial_ads'] as bool;
     }
   }
 
   bool get showFbInterstitialAds {
     try {
-      return _remoteConfig.getBool('show_fb_interstitial_ads');
+      return _remoteConfig.getBool('scanner_docs_show_fb_interstitial_ads');
     } catch (e) {
-      print('⚠️ Error getting show_fb_interstitial_ads: $e');
-      return _defaults['show_fb_interstitial_ads'] as bool;
+      print('⚠️ Error getting scanner_docs_show_fb_interstitial_ads: $e');
+      return _defaults['scanner_docs_show_fb_interstitial_ads'] as bool;
     }
   }
 
@@ -254,13 +264,13 @@ class RemoteConfigService {
   /// Get interstitial ad frequency (show after X screens)
   int get interstitialAdFrequency {
     try {
-      final frequency = _remoteConfig.getInt('interstitial_ad_frequency');
+      final frequency = _remoteConfig.getInt('scanner_docs_interstitial_ad_frequency');
       final finalFrequency = frequency > 0 ? frequency : 3;
-      print('🔧 Firebase Remote Config - interstitial_ad_frequency: $finalFrequency (raw: $frequency)');
-      return finalFrequency; // Minimum 1
+      print('🔧 Firebase Remote Config - scanner_docs_interstitial_ad_frequency: $finalFrequency (raw: $frequency)');
+      return finalFrequency;
     } catch (e) {
-      print('⚠️ Error getting interstitial_ad_frequency: $e');
-      final defaultFreq = _defaults['interstitial_ad_frequency'] as int;
+      print('⚠️ Error getting scanner_docs_interstitial_ad_frequency: $e');
+      final defaultFreq = _defaults['scanner_docs_interstitial_ad_frequency'] as int;
       print('🔧 Using default frequency: $defaultFreq');
       return defaultFreq;
     }
@@ -270,18 +280,18 @@ class RemoteConfigService {
   String get bannerAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_banner_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_banner_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_banner_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_banner_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting banner ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_banner_ad_id'] as String;
+      return _defaults['scanner_docs_android_banner_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_banner_ad_id'] as String;
+      return _defaults['scanner_docs_ios_banner_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -289,18 +299,18 @@ class RemoteConfigService {
   String get interstitialAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_interstitial_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_interstitial_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_interstitial_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_interstitial_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting interstitial ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_interstitial_ad_id'] as String;
+      return _defaults['scanner_docs_android_interstitial_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_interstitial_ad_id'] as String;
+      return _defaults['scanner_docs_ios_interstitial_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -308,18 +318,18 @@ class RemoteConfigService {
   String get nativeAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_native_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_native_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_native_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_native_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting native ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_native_ad_id'] as String;
+      return _defaults['scanner_docs_android_native_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_native_ad_id'] as String;
+      return _defaults['scanner_docs_ios_native_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -327,18 +337,18 @@ class RemoteConfigService {
   String get openAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_open_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_open_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_open_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_open_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting open ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_open_ad_id'] as String;
+      return _defaults['scanner_docs_android_open_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_open_ad_id'] as String;
+      return _defaults['scanner_docs_ios_open_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -347,18 +357,18 @@ class RemoteConfigService {
   String get fbBannerAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_fb_banner_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_fb_banner_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_fb_banner_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_fb_banner_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting FB banner ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_fb_banner_ad_id'] as String;
+      return _defaults['scanner_docs_android_fb_banner_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_fb_banner_ad_id'] as String;
+      return _defaults['scanner_docs_ios_fb_banner_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -366,18 +376,18 @@ class RemoteConfigService {
   String get fbInterstitialAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_fb_interstitial_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_fb_interstitial_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_fb_interstitial_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_fb_interstitial_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting FB interstitial ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_fb_interstitial_ad_id'] as String;
+      return _defaults['scanner_docs_android_fb_interstitial_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_fb_interstitial_ad_id'] as String;
+      return _defaults['scanner_docs_ios_fb_interstitial_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }
@@ -385,18 +395,18 @@ class RemoteConfigService {
   String get fbNativeAdUnitId {
     try {
       if (Platform.isAndroid) {
-        return _remoteConfig.getString('android_fb_native_ad_id');
+        return _remoteConfig.getString('scanner_docs_android_fb_native_ad_id');
       } else if (Platform.isIOS) {
-        return _remoteConfig.getString('ios_fb_native_ad_id');
+        return _remoteConfig.getString('scanner_docs_ios_fb_native_ad_id');
       }
     } catch (e) {
       print('⚠️ Error getting FB native ad unit ID: $e');
     }
     
     if (Platform.isAndroid) {
-      return _defaults['android_fb_native_ad_id'] as String;
+      return _defaults['scanner_docs_android_fb_native_ad_id'] as String;
     } else if (Platform.isIOS) {
-      return _defaults['ios_fb_native_ad_id'] as String;
+      return _defaults['scanner_docs_ios_fb_native_ad_id'] as String;
     }
     throw UnsupportedError('Unsupported platform');
   }

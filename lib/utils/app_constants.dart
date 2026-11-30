@@ -6,21 +6,26 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
 
 class AppConstants {
   static final ImagePicker _imagePicker = ImagePicker();
+  
+  // Contact Details
+  static const String contactEmail = 'vaghasiyasanket36@gmail.com';
+  static const String contactNumber = '+91 97260 30303';
+  
   // App URLs
-  static const String playStoreUrl = 'https://play.google.com/store/apps/details?id=com.xstudios.fastscan';
-  static const String contactUsUrl = 'https://fastscanapp.com/en/contact';
-  static const String privacyPolicyUrl = 'https://fastscanapp.com/en/privacy';
-  static const String termsConditionsUrl = 'https://fastscanapp.com/en/terms';
-  static const String faqUrl = 'https://fastscanapp.com/en#faq';
-  static const String shareMessage = 'Try PDF Scanner App! It helps scan and share any documents you need. http://play.google.com/store/apps/details?id=com.xstudios.fastscan';
+  static const String playStoreUrl = 'https://play.google.com/store/apps/details?id=com.document_viewer_all_in_one';
+  static const String contactUsUrl = 'mailto:vaghasiyasanket36@gmail.com';
+  static const String privacyPolicyUrl = 'https://your-website.com/privacy-policy';
+  static const String termsConditionsUrl = 'https://your-website.com/terms-conditions';
+  static const String faqUrl = 'https://your-website.com/faq';
+  static const String shareMessage = 'Try Document Viewer App! It helps scan and share any documents you need. http://play.google.com/store/apps/details?id=com.document_viewer_all_in_one';
 
   static showCommonSnackBar({required String message, bool isError = false, bool isSuccess = false, BuildContext? context}) {
     Get.snackbar(

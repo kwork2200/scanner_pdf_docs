@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
-import 'package:scanner_pdf_docs/utils/app_dimensions.dart';
-import 'package:scanner_pdf_docs/utils/app_font_sizes.dart';
-import 'package:scanner_pdf_docs/utils/app_font_weights.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/utils/spacing_widget.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_app_bar.dart';
-import 'package:scanner_pdf_docs/widgets/common/common_text.dart';
-import 'package:scanner_pdf_docs/widgets/common/ad_on_back_wrapper.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_dimensions.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_sizes.dart';
+import 'package:document_viewer_all_in_one/utils/app_font_weights.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/utils/spacing_widget.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_app_bar.dart';
+import 'package:document_viewer_all_in_one/widgets/common/common_text.dart';
+import 'package:document_viewer_all_in_one/widgets/common/ad_on_back_wrapper.dart';
 
 class FaqScreen extends StatelessWidget {
   const FaqScreen({super.key});
@@ -37,8 +37,8 @@ class FaqScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _buildFaqItem(
-                question: 'What is PDF Scanner?',
-                answer: 'PDF Scanner is a powerful mobile application that allows you to scan documents, convert them to PDF, and manage your digital documents efficiently.',
+                question: 'What is Document Viewer?',
+                answer: 'Document Viewer is a powerful mobile application that allows you to scan documents, convert them to PDF, and manage your digital documents efficiently.',
               ),
               _buildFaqItem(
                 question: 'How do I scan a document?',
@@ -105,6 +105,7 @@ class FaqScreen extends StatelessWidget {
           fontWeight: AppFontWeights.normal,
           color: AppColors.grey,
           textAlign: TextAlign.justify,
+          softWrap: true,
         ),
         Spacing.height(AppDimensions.spacingMedium),
         Divider(

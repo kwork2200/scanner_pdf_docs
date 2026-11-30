@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/qr_scanner/qr_scanner_controller.dart';
+import 'package:document_viewer_all_in_one/screens/qr_scanner/qr_scanner_controller.dart';
 
 class QrScannerBinding extends Bindings {
   @override

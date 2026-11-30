@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:scanner_pdf_docs/screens/app_pin/app_pin/app_pin_controller.dart';
-import 'package:scanner_pdf_docs/utils/app_constants.dart';
-import 'package:scanner_pdf_docs/utils/app_texts.dart';
-import 'package:scanner_pdf_docs/routes/app_routes.dart';
+import 'package:document_viewer_all_in_one/screens/app_pin/app_pin/app_pin_controller.dart';
+import 'package:document_viewer_all_in_one/utils/app_constants.dart';
+import 'package:document_viewer_all_in_one/utils/app_texts.dart';
+import 'package:document_viewer_all_in_one/routes/app_routes.dart';
 
 class PinVerificationController extends GetxController {
   final currentPin = ''.obs;

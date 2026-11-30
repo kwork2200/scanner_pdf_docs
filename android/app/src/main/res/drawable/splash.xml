@@ -4,12 +4,34 @@
     android:height="288dp"
     android:viewportWidth="288"
     android:viewportHeight="288">
+    <!-- Background -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M144,72
-                          C99.8,72 64,107.8 64,152
-                          C64,196.2 99.8,232 144,232
-                          C188.2,232 224,196.2 224,152
-                          C224,107.8 188.2,72 144,72
+        android:pathData="M0,0h288v288h-288z"/>
+    <!-- Document Icon -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M94,64
+                          L94,224
+                          L194,224
+                          L194,104
+                          L154,64
+                          Z
+                          M104,74
+                          L144,74
+                          L144,104
+                          L184,104
+                          L184,214
+                          L104,214
                           Z"/>
+    <!-- Scan Lines -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M114,124h60v4h-60z"/>
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M114,144h60v4h-60z"/>
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M114,164h40v4h-40z"/>
 </vector>

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:scanner_pdf_docs/utils/functions.dart';
-import 'package:scanner_pdf_docs/widgets/components/ads/interstitial_ad_manager.dart';
+import 'package:document_viewer_all_in_one/utils/functions.dart';
+import 'package:document_viewer_all_in_one/widgets/components/ads/interstitial_ad_manager.dart';
 
 /// Wrapper widget that shows interstitial ads on back navigation
 /// Handles both AppBar back button and system back button

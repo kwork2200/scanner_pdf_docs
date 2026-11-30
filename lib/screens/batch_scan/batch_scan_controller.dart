@@ -4,7 +4,7 @@ import 'package:camera/camera.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:path/path.dart' as path;
-import 'package:scanner_pdf_docs/screens/scan/scan_controller.dart';
+import 'package:document_viewer_all_in_one/screens/scan/scan_controller.dart';
 
 class BatchScanController extends GetxController {
   CameraController? cameraController;

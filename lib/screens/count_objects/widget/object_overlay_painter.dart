@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_mlkit_object_detection/google_mlkit_object_detection.dart';
-import 'package:scanner_pdf_docs/utils/app_colors.dart';
+import 'package:document_viewer_all_in_one/utils/app_colors.dart';
 
 class ObjectOverlayPainter extends CustomPainter {
   final List<DetectedObject> objects;
